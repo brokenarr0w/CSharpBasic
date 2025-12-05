@@ -1,10 +1,18 @@
-﻿// See https://aka.ms/new-console-template for more information
+﻿using Basic._00.HelloWorld;
+using Basic._01.BasicGrammar;
 
-using Basic._00.HelloWorld;
-
-HelloWorld test = new HelloWorld()
+namespace Basic
 {
-    TestString = "HelloWorld"
-};
+  internal static class Program
+  {
+      private static void Main()
+      {
+          Grammar.ConsoleIo();
+          Grammar.ControlFlow();
+          Grammar.Exception();
+          Grammar.Operator();
+      }
+  }
+  
+}
 
-test.Print();
