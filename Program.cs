@@ -7,10 +7,14 @@ namespace Basic
   {
       private static void Main()
       {
-          Grammar.ConsoleIo();
-          Grammar.ControlFlow();
-          Grammar.Exception();
-          Grammar.Operator();
+          // Grammar.ConsoleIo();
+          // Grammar.ControlFlow();
+          // Grammar.Exception();
+          // Grammar.Operator();
+          // ConsoleGame game = new ConsoleGame();
+          // game.Start();
+          ConsoleGameAI game = new ConsoleGameAI();
+          game.Start();
       }
   }
   
